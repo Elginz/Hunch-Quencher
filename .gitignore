@@ -1,0 +1,20 @@
+# Secrets & local user configs
+.env
+.env.*
+!.env.example
+credentials/
+config/settings.json
+config/author_profile.md
+config/forbidden_terms.local.txt
+
+# Runtime outputs & HTTP/paper caches
+output/
+.cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store

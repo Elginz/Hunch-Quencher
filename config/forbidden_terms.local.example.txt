@@ -1,0 +1,16 @@
+# Copy to config/forbidden_terms.local.txt (git-ignored) and fill in your own.
+# One regex (or literal phrase) per line, case-insensitive.
+
+# Internal tool codenames / acronyms at your employer
+# \bInternalBuildTool\b
+# \bInternalCodeReviewTool\b
+
+# Customer, partner and deal names you must not mention
+# \bAcme Retail\b
+# \bProject Falcon\b
+
+# Unreleased product names
+# \bNextGenThing\b
+
+# People who have not agreed to be named
+# \bJane Doe\b

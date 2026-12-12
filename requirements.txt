@@ -1,0 +1,11 @@
+# Zero external packages are required to run Hunch-Quencher (`python3 quench.py`).
+# Core research, full-paper HTML parsing, AI API calls, and voice linting all use
+# the Python 3.9+ standard library.
+#
+# Optional: install pypdf for PDF full-text extraction if `pdftotext` is not installed:
+# pypdf>=4.0
+#
+# Optional: install these only if you want to log briefs to Google Sheets:
+# gspread>=6.0,<7
+# google-auth>=2.29
+# google-auth-oauthlib>=1.2

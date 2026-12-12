@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/linkedin_research_helper.py:*)",
+      "Bash(python scripts/linkedin_research_helper.py:*)",
+      "Bash(python3 -m unittest:*)",
+      "Bash(python3 -m pip install -r requirements.txt)",
+      "Read(./config/**)",
+      "Read(./docs/**)",
+      "Read(./templates/**)",
+      "Read(./output/**)",
+      "Write(./output/**)",
+      "WebFetch(domain:arxiv.org)",
+      "WebFetch(domain:ar5iv.labs.arxiv.org)",
+      "WebFetch(domain:api.openalex.org)",
+      "WebFetch(domain:doi.org)"
+    ],
+    "deny": [
+      "Read(./credentials/**)",
+      "Read(./config/settings.json)",
+      "Read(./.cache/**)",
+      "Bash(curl:*)",
+      "Bash(wget:*)"
+    ]
+  }
+}
